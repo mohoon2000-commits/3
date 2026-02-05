@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanrio Style Main</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="css/main.css" />
+
+  <!-- JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+  <!-- SNS FIXED -->
+  <div class="sns_fixed">
+    <a href="#" class="sns_btn" aria-label="Instagram">
+      <img src="img/icon1.png" alt="Instagram" />
+    </a>
+    <a href="#" class="sns_btn" aria-label="YouTube">
+      <img src="img/icon2.png" alt="YouTube" />
+    </a>
+  </div>
+
+  <!-- HEADER -->
+  <div class="header_wrap">
+    <header class="header">
+
+      <!-- Mobile Menu Button -->
+      <a href="#" class="btn_trigger mo" aria-label="모바일 메뉴 열기">
+        <img src="img/hmburger.png" alt="메뉴" />
+      </a>
+
+      <!-- Logo -->
+      <h1 class="logo">
+        <a href="#">
+          <img src="img/logo.png" alt="Sanrio Style" />
+        </a>
+      </h1>
+
+      <!-- Navigation -->
+      <nav class="gnb" aria-label="주요 메뉴">
+        <ul class="gnb_list">
+          <li class="has_sub">
+            <a href="#">회사소개</a>
+            <ul class="sub">
+              <li><a href="#">브랜드 소개</a></li>
+              <li><a href="#">연혁</a></li>
+              <li><a href="#">오시는 길</a></li>
+            </ul>
+          </li>
+
+          <li class="has_sub">
+            <a href="#">캐릭터</a>
+            <ul class="sub">
+              <li><a href="#">캐릭터 소개</a></li>
+              <li><a href="#">신규 캐릭터</a></li>
+            </ul>
+          </li>
+
+          <li class="has_sub">
+            <a href="#">콘텐츠</a>
+            <ul class="sub">
+              <li><a href="#">뉴스</a></li>
+              <li><a href="#">이벤트</a></li>
+              <li><a href="#">갤러리</a></li>
+            </ul>
+          </li>
+
+          <li><a href="#">스토어</a></li>
+          <li><a href="#">라이선싱</a></li>
+          <li><a href="#">문의</a></li>
+        </ul>
+
+        <a href="#" class="btn_close mo" aria-label="모바일 메뉴 닫기">
+          <img src="img/close.png" alt="닫기" />
+        </a>
+      </nav>
+
+    </header>
+
+    <!-- header 밖 -->
+    <div class="nav_dim" aria-hidden="true"></div>
+  </div>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- MAIN VISUAL -->
+    <section class="main_visual" aria-label="메인 슬라이더">
+      <div class="swiper mainSwiper">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide is-frame">
+            <img src="img/main.png" alt="메인 배너 1">
+          </div>
+
+          <div class="swiper-slide is-cover">
+            <img src="img/main2.jpg" alt="메인 배너 2">
+          </div>
+
+        </div>
+
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </section>
+
+    <!-- CHARACTER -->
+    <section class="container section character">
+      <div class="section_head section_head--center">
+        <h2>CHARACTER</h2>
+        <a href="#" class="more more--center">VIEW MORE <span class="arrow">→</span></a>
+      </div>
+
+      <div class="grid5">
+        <a href="#" class="circle">
+          <div class="circle_thumb bg-kitty"><img src="img/1.png" alt="헬로키티"></div>
+          <div class="circle_txt"><span>헬로키티</span><em>HELLO KITTY</em></div>
+        </a>
+
+        <a href="#" class="circle">
+          <div class="circle_thumb bg-melody"><img src="img/2.png" alt="마이멜로디"></div>
+          <div class="circle_txt"><span>마이멜로디</span><em>MY MELODY</em></div>
+        </a>
+
+        <a href="#" class="circle">
+          <div class="circle_thumb bg-kuromi"><img src="img/3.png" alt="쿠로미"></div>
+          <div class="circle_txt"><span>쿠로미</span><em>KUROMI</em></div>
+        </a>
+
+        <a href="#" class="circle">
+          <div class="circle_thumb bg-pompom"><img src="img/4.png" alt="폼폼푸린"></div>
+          <div class="circle_txt"><span>폼폼푸린</span><em>POMPOMPURIN</em></div>
+        </a>
+
+        <a href="#" class="circle">
+          <div class="circle_thumb bg-cinna"><img src="img/5.png" alt="시나모롤"></div>
+          <div class="circle_txt"><span>시나모롤</span><em>CINNAMOROLL</em></div>
+        </a>
+
+        <a href="#" class="circle">
+          <div class="circle_thumb bg-twinstar"><img src="img/6.png" alt="리틀트윈스타"></div>
+          <div class="circle_txt"><span>리틀트윈스타</span><em>LITTLE TWIN STARS</em></div>
+        </a>
+
+        <a href="#" class="circle">
+          <div class="circle_thumb bg-pochacco"><img src="img/7.png" alt="포차코"></div>
+          <div class="circle_txt"><span>포차코</span><em>POCHACCO</em></div>
+        </a>
+
+        <a href="#" class="circle">
+          <div class="circle_thumb bg-keroppi"><img src="img/8.png" alt="케로케로케로피"></div>
+          <div class="circle_txt"><span>케로케로케로피</span><em>KEROKEROKEROPPI</em></div>
+        </a>
+      </div>
+    </section>
+
+    <div class="section_wrap">
+
+      <!-- RECRUIT -->
+      <section class="sec sec_recruit">
+        <span class="shape dot y"></span>
+        <span class="shape dot b"></span>
+        <span class="shape tri r"></span>
+        <span class="shape tri g"></span>
+        <span class="shape spark s1"></span>
+        <span class="shape spark s2"></span>
+
+        <div class="sec_inner">
+          <h2 class="sec_title">RECRUIT</h2>
+
+          <div class="recruit_grid">
+            <article class="recruit_card">
+              <div class="recruit_img"><img src="img/recruit1.png" alt="채용공고"></div>
+              <h3 class="recruit_tit">채용공고</h3>
+              <p class="recruit_desc">산리오코리아에서<br>인재를 찾습니다</p>
+              <a href="#" class="btn_more">MORE</a>
+            </article>
+
+            <article class="recruit_card">
+              <div class="recruit_img"><img src="img/recruit2.png" alt="직무소개"></div>
+              <h3 class="recruit_tit">직무소개</h3>
+              <p class="recruit_desc">산리오코리아에서는<br>어떤 일을 할까요?</p>
+              <a href="#" class="btn_more">MORE</a>
+            </article>
+
+            <article class="recruit_card">
+              <div class="recruit_img"><img src="img/recruit3.png" alt="복리후생"></div>
+              <h3 class="recruit_tit">복리후생</h3>
+              <p class="recruit_desc">산리오코리아에서<br>누릴 수 있는것!</p>
+              <a href="#" class="btn_more">MORE</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PLACE -->
+      <section class="sec sec_place">
+        <a href="#" class="place_banner" aria-label="PLACE">
+          <img src="img/place.jpg" alt="PLACE 배너">
+          <div class="place_overlay">
+            <h2>PLACE</h2>
+            <span class="place_btn">PLACE MORE <i>→</i></span>
+          </div>
+        </a>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer_bar">
+      <div class="footer_inner">
+        <p class="copy">© 2023 SANRIO CO., LTD.</p>
+        <a href="#" class="privacy_btn">개인정보처리방침</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TOP BUTTON -->
+  <button class="btn_top" type="button" aria-label="맨 위로">
+    <span>▲</span>
+    <strong>TOP</strong>
+  </button>
+
+</body>
+</html>
